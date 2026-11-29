@@ -74,4 +74,8 @@ body{display:flex;align-items:center;justify-content:center;min-height:100vh;min
  function closeContent(){q.classList.remove('show');q.setAttribute('aria-hidden','true');if(active)active.classList.remove('open');setTimeout(()=>{cal.style.setProperty('--z',1);setTimeout(()=>{busy=false;active=null;if(lastFocus)lastFocus.focus({preventScroll:true});},700)},320);}
  closeBtn.addEventListener('click',closeContent);doneBtn.addEventListener('click',closeContent);q.addEventListener('click',e=>{if(e.target===q)closeContent();});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&q.classList.contains('show'))closeContent();});
 })();
+
 </script></body></html>
+
+<script data-goatcounter="https://michael-haslund.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
