@@ -555,7 +555,32 @@ textarea:focus { outline: var(--focus-ring); border-color: var(--color-blue); }
   font-weight: 850;
 }
 
-/* 14. HJÆLPEKLASSER ------------------------------------------------- */
+/* 14. VIDEO --------------------------------------------------------- */
+.videobox {
+  width: 100%;
+}
+
+.video-placeholder {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  padding: 0;
+  border-radius: var(--radius-md);
+  background: #000;
+}
+
+.video-placeholder iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  border: 0;
+  display: block;
+}
+
+/* 15. HJÆLPEKLASSER ------------------------------------------------- */
 .mt-1 { margin-top: var(--space-1); }
 .mt-2 { margin-top: var(--space-2); }
 .mt-3 { margin-top: var(--space-3); }
@@ -567,7 +592,7 @@ textarea:focus { outline: var(--focus-ring); border-color: var(--color-blue); }
 .footer,
 footer { padding: 30px 18px; color: var(--color-muted); text-align: center; }
 
-/* 15. RESPONSIVITET ------------------------------------------------- */
+/* 16. RESPONSIVITET ------------------------------------------------- */
 @media (max-width: 780px) {
   :root { --page-padding: 16px; }
   .hero-inner,
@@ -604,7 +629,7 @@ footer { padding: 30px 18px; color: var(--color-muted); text-align: center; }
   }
 }
 
-/* 16. PRINT --------------------------------------------------------- */
+/* 17. PRINT --------------------------------------------------------- */
 @media print {
   .top,
   .site-header,
@@ -625,7 +650,7 @@ footer { padding: 30px 18px; color: var(--color-muted); text-align: center; }
 }
 
 
-/* 17. FORSIDE ------------------------------------------------------- */
+/* 18. FORSIDE ------------------------------------------------------- */
 .home-hero,
 body > .hero:first-of-type {
   padding: 80px 20px;
@@ -720,174 +745,4 @@ body > footer p { max-width: none; margin-inline: auto; text-align: center; }
   body > .section { padding-block: 40px; }
   .learning-journey { padding: 35px 18px; }
   .learning-line { display: none; }
-}
-
-/* ==================================================================
-   JULETEMA - test af central main.css
-   Layout og indhold bevares. Kun det visuelle tema ændres.
-   ================================================================== */
-:root {
-  --color-navy: #123d23;
-  --color-blue: #176b3a;
-  --color-sky: #edf7ef;
-  --color-gold: #d4a72c;
-  --color-green: #176b3a;
-  --color-purple: #8b1e2d;
-  --color-danger: #b32635;
-  --color-ink: #26352b;
-  --color-muted: #66756b;
-  --color-page: #fbf7ee;
-  --color-line: #d5e2d5;
-  --color-white: #fffdf8;
-  --color-focus: #c79216;
-  --color-info-soft: #edf7ef;
-  --color-success-soft: #edf8ef;
-  --color-warning-soft: #fff7da;
-  --color-reflect-soft: #f9ecee;
-  --color-danger-soft: #fcebed;
-  --shadow-card: 0 12px 30px rgba(26,74,43,.14);
-  --shadow-hover: 0 16px 34px rgba(139,30,45,.18);
-}
-
-body {
-  background:
-    radial-gradient(circle at 12px 12px, rgba(255,255,255,.88) 0 2px, transparent 2.5px) 0 0 / 42px 42px,
-    var(--color-page);
-}
-
-.top {
-  background: linear-gradient(90deg,#0d3b24,#176b3a 50%,#0d3b24) !important;
-  border-bottom: 3px solid var(--color-gold);
-}
-
-.site-header {
-  border-bottom: 3px solid var(--color-danger);
-  background: rgba(255,253,248,.97);
-}
-
-.hero {
-  position: relative;
-  overflow: hidden;
-  background: linear-gradient(135deg,#0e4428 0%,#176b3a 48%,#8b1e2d 100%) !important;
-}
-
-/* Mørk ledning, som smyger sig hen over toppen af hero/overskriften. */
-.hero::before {
-  content: "";
-  position: absolute;
-  z-index: 1;
-  top: 16px;
-  left: -2%;
-  width: 104%;
-  height: 34px;
-  border-top: 4px solid #173524;
-  border-radius: 50%;
-  transform: rotate(-1deg);
-  pointer-events: none;
-}
-
-/* Røde og gyldne julelys. */
-.hero::after {
-  content: "";
-  position: absolute;
-  z-index: 2;
-  top: 18px;
-  left: 2%;
-  width: 96%;
-  height: 28px;
-  background:
-    radial-gradient(ellipse at center,#ffd84d 0 32%,#b8840c 34% 43%,transparent 45%) 0 0 / 78px 22px repeat-x,
-    radial-gradient(ellipse at center,#e13b49 0 32%,#8b1e2d 34% 43%,transparent 45%) 39px 11px / 78px 22px repeat-x;
-  filter: drop-shadow(0 0 5px rgba(255,216,77,.8));
-  pointer-events: none;
-}
-
-.hero > * { position: relative; z-index: 3; }
-.hero-icon,.heroicon {
-  border: 4px solid var(--color-gold) !important;
-  box-shadow: 0 20px 45px rgba(0,0,0,.28),0 0 0 7px rgba(255,255,255,.1);
-}
-
-/* Forsiden: nu bruger også læringsrejsen temafarverne. */
-.learning-journey {
-  border-color: #c7d9c8;
-  background: linear-gradient(145deg,#fffdf8,var(--color-info-soft));
-}
-.learning-line { background: #b7cfba; }
-.learning-number {
-  background: linear-gradient(145deg,#176b3a,#0f4b29);
-  box-shadow: 0 0 0 3px #fffdf8,0 0 0 5px var(--color-gold);
-}
-.learning-step:nth-of-type(even) .learning-number {
-  background: linear-gradient(145deg,#b32635,#7f1724);
-}
-
-/* Store forsidelinks, der tidligere var låst til blå. */
-.special-card,
-.apps {
-  background: linear-gradient(135deg,#123d23,#176b3a) !important;
-  border: 2px solid #d4a72c;
-}
-.special-card:nth-child(even) {
-  background: linear-gradient(135deg,#7f1724,#b32635) !important;
-}
-.mobile {
-  background: linear-gradient(135deg,#123d23,#237d43) !important;
-}
-
-.emne { border-color: #c6d9c7; }
-.emne:hover,.emne:focus-visible { background: #edf8ef; }
-.card:nth-child(odd) { border-top: 4px solid var(--color-green); }
-.card:nth-child(even) { border-top: 4px solid var(--color-danger); }
-.chapter-number,.chapterno { background: var(--color-danger); }
-.primary,.primary-button,.submit-button { background: var(--color-green); }
-.secondary,.secondary-button { border-color: var(--color-danger); color: #8b1e2d; }
-.section-kicker,.eyebrow-blue { color: #a32130; }
-.under-construction { color: #ba1e2d; }
-
-/* Footer centreret og julefarvet. */
-footer,.footer,body > footer {
-  width: 100%;
-  border-top: 3px solid var(--color-gold);
-  background: #123d23;
-  color: #fffdf8;
-  text-align: center !important;
-}
-footer p,.footer p,body > footer p {
-  max-width: none;
-  margin-right: auto;
-  margin-left: auto;
-  text-align: center !important;
-}
-
-@media (max-width:780px) {
-  .hero::after {
-    background-size: 58px 20px,58px 20px;
-    background-position: 0 0,29px 10px;
-  }
-}
-
-@media (prefers-reduced-motion:no-preference) {
-  @keyframes christmas-glow {
-    0%,100% { filter: drop-shadow(0 0 3px rgba(255,216,77,.6)); }
-    50% { filter: drop-shadow(0 0 8px rgba(255,216,77,.95)); }
-  }
-  .hero::after { animation: christmas-glow 2.4s ease-in-out infinite; }
-}
-
-@media print {
-  body { background:#fff; }
-  .hero::before,.hero::after { display:none !important; }
-  footer,.footer,body > footer { background:#fff; color:#000; border-top:1px solid #999; }
-}
-
-/* JULETEMA: bedre kontrast på overskrifter i mørke forsidelinks */
-.special-card h2,
-.special-card h3,
-.special-card strong,
-.apps h2,
-.apps h3,
-.mobile h2,
-.mobile h3 {
-  color: var(--color-gold) !important;
 }
