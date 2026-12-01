@@ -1,6 +1,28 @@
 {
-  "generated": "2026-12-01T06:45:16.939459+00:00",
+  "generated": "2026-12-01T07:11:22.202755+00:00",
   "items": [
+    {
+      "type": "folder",
+      "name": "fakenews",
+      "children": [
+        {
+          "type": "folder",
+          "name": "materialer",
+          "children": [
+            {
+              "type": "file",
+              "name": "Fakenews.pdf",
+              "url": "downloads/fakenews/materialer/Fakenews.pdf",
+              "extension": "pdf",
+              "size": 4914173,
+              "size_display": "4,7 MB",
+              "modified": "2026-12-01T08:10:55+01:00",
+              "modified_display": "01-12-2026"
+            }
+          ]
+        }
+      ]
+    },
     {
       "type": "folder",
       "name": "filhåndtering",
@@ -16,7 +38,7 @@
               "extension": "pdf",
               "size": 5218485,
               "size_display": "5,0 MB",
-              "modified": "2026-12-01T07:44:51+01:00",
+              "modified": "2026-12-01T08:10:55+01:00",
               "modified_display": "01-12-2026"
             },
             {
@@ -26,7 +48,7 @@
               "extension": "pdf",
               "size": 5218475,
               "size_display": "5,0 MB",
-              "modified": "2026-12-01T07:44:51+01:00",
+              "modified": "2026-12-01T08:10:55+01:00",
               "modified_display": "01-12-2026"
             },
             {
@@ -36,7 +58,7 @@
               "extension": "pdf",
               "size": 5213415,
               "size_display": "5,0 MB",
-              "modified": "2026-12-01T07:44:51+01:00",
+              "modified": "2026-12-01T08:10:55+01:00",
               "modified_display": "01-12-2026"
             },
             {
@@ -46,7 +68,7 @@
               "extension": "pdf",
               "size": 4695452,
               "size_display": "4,5 MB",
-              "modified": "2026-12-01T07:44:51+01:00",
+              "modified": "2026-12-01T08:10:55+01:00",
               "modified_display": "01-12-2026"
             },
             {
@@ -56,7 +78,7 @@
               "extension": "zip",
               "size": 28015830,
               "size_display": "26,7 MB",
-              "modified": "2026-12-01T07:44:51+01:00",
+              "modified": "2026-12-01T08:10:55+01:00",
               "modified_display": "01-12-2026"
             },
             {
@@ -66,7 +88,7 @@
               "extension": "zip",
               "size": 10363345,
               "size_display": "9,9 MB",
-              "modified": "2026-12-01T07:44:51+01:00",
+              "modified": "2026-12-01T08:10:55+01:00",
               "modified_display": "01-12-2026"
             }
           ]
@@ -88,7 +110,7 @@
               "extension": "pdf",
               "size": 4339363,
               "size_display": "4,1 MB",
-              "modified": "2026-12-01T07:44:51+01:00",
+              "modified": "2026-12-01T08:10:55+01:00",
               "modified_display": "01-12-2026"
             },
             {
@@ -98,7 +120,7 @@
               "extension": "pdf",
               "size": 4477366,
               "size_display": "4,3 MB",
-              "modified": "2026-12-01T07:44:51+01:00",
+              "modified": "2026-12-01T08:10:55+01:00",
               "modified_display": "01-12-2026"
             }
           ]
@@ -120,7 +142,7 @@
               "extension": "pdf",
               "size": 4615643,
               "size_display": "4,4 MB",
-              "modified": "2026-12-01T07:44:51+01:00",
+              "modified": "2026-12-01T08:10:55+01:00",
               "modified_display": "01-12-2026"
             }
           ]
@@ -142,7 +164,7 @@
               "extension": "pdf",
               "size": 5048981,
               "size_display": "4,8 MB",
-              "modified": "2026-12-01T07:44:51+01:00",
+              "modified": "2026-12-01T08:10:55+01:00",
               "modified_display": "01-12-2026"
             },
             {
@@ -152,7 +174,7 @@
               "extension": "pdf",
               "size": 4430733,
               "size_display": "4,2 MB",
-              "modified": "2026-12-01T07:44:51+01:00",
+              "modified": "2026-12-01T08:10:55+01:00",
               "modified_display": "01-12-2026"
             },
             {
@@ -162,7 +184,7 @@
               "extension": "pdf",
               "size": 4449355,
               "size_display": "4,2 MB",
-              "modified": "2026-12-01T07:44:51+01:00",
+              "modified": "2026-12-01T08:10:55+01:00",
               "modified_display": "01-12-2026"
             },
             {
@@ -172,7 +194,7 @@
               "extension": "docx",
               "size": 17252,
               "size_display": "16,8 KB",
-              "modified": "2026-12-01T07:44:51+01:00",
+              "modified": "2026-12-01T08:10:55+01:00",
               "modified_display": "01-12-2026"
             },
             {
@@ -182,7 +204,7 @@
               "extension": "docx",
               "size": 39859,
               "size_display": "38,9 KB",
-              "modified": "2026-12-01T07:44:51+01:00",
+              "modified": "2026-12-01T08:10:55+01:00",
               "modified_display": "01-12-2026"
             },
             {
@@ -192,7 +214,7 @@
               "extension": "docx",
               "size": 29841,
               "size_display": "29,1 KB",
-              "modified": "2026-12-01T07:44:51+01:00",
+              "modified": "2026-12-01T08:10:55+01:00",
               "modified_display": "01-12-2026"
             },
             {
@@ -202,7 +224,7 @@
               "extension": "pdf",
               "size": 65992,
               "size_display": "64,4 KB",
-              "modified": "2026-12-01T07:44:51+01:00",
+              "modified": "2026-12-01T08:10:55+01:00",
               "modified_display": "01-12-2026"
             },
             {
@@ -212,7 +234,7 @@
               "extension": "docx",
               "size": 1087598,
               "size_display": "1,0 MB",
-              "modified": "2026-12-01T07:44:51+01:00",
+              "modified": "2026-12-01T08:10:55+01:00",
               "modified_display": "01-12-2026"
             }
           ]
@@ -234,7 +256,7 @@
               "extension": "pdf",
               "size": 587144,
               "size_display": "573,4 KB",
-              "modified": "2026-12-01T07:44:51+01:00",
+              "modified": "2026-12-01T08:10:55+01:00",
               "modified_display": "01-12-2026"
             },
             {
@@ -244,7 +266,159 @@
               "extension": "pdf",
               "size": 593674,
               "size_display": "579,8 KB",
-              "modified": "2026-12-01T07:44:51+01:00",
+              "modified": "2026-12-01T08:10:55+01:00",
+              "modified_display": "01-12-2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "folder",
+      "name": "regneark",
+      "children": [
+        {
+          "type": "folder",
+          "name": "materialer",
+          "children": [
+            {
+              "type": "file",
+              "name": "budget-skabelon-ny (1).xls",
+              "url": "downloads/regneark/materialer/budget-skabelon-ny%20%281%29.xls",
+              "extension": "xls",
+              "size": 254976,
+              "size_display": "249,0 KB",
+              "modified": "2026-12-01T08:10:55+01:00",
+              "modified_display": "01-12-2026"
+            },
+            {
+              "type": "file",
+              "name": "Budgetskabelon -version2.xlsx",
+              "url": "downloads/regneark/materialer/Budgetskabelon%20-version2.xlsx",
+              "extension": "xlsx",
+              "size": 23876,
+              "size_display": "23,3 KB",
+              "modified": "2026-12-01T08:10:55+01:00",
+              "modified_display": "01-12-2026"
+            },
+            {
+              "type": "file",
+              "name": "budgetskema-coopbank.xlsx",
+              "url": "downloads/regneark/materialer/budgetskema-coopbank.xlsx",
+              "extension": "xlsx",
+              "size": 44222,
+              "size_display": "43,2 KB",
+              "modified": "2026-12-01T08:10:55+01:00",
+              "modified_display": "01-12-2026"
+            },
+            {
+              "type": "file",
+              "name": "Excel.pdf",
+              "url": "downloads/regneark/materialer/Excel.pdf",
+              "extension": "pdf",
+              "size": 696290,
+              "size_display": "680,0 KB",
+              "modified": "2026-12-01T08:10:55+01:00",
+              "modified_display": "01-12-2026"
+            },
+            {
+              "type": "file",
+              "name": "Libreoffice_Calc.pdf",
+              "url": "downloads/regneark/materialer/Libreoffice_Calc.pdf",
+              "extension": "pdf",
+              "size": 634541,
+              "size_display": "619,7 KB",
+              "modified": "2026-12-01T08:10:55+01:00",
+              "modified_display": "01-12-2026"
+            },
+            {
+              "type": "file",
+              "name": "Øvelse 10 - sortering.xlsx",
+              "url": "downloads/regneark/materialer/%C3%98velse%2010%20-%20sortering.xlsx",
+              "extension": "xlsx",
+              "size": 24475,
+              "size_display": "23,9 KB",
+              "modified": "2026-12-01T08:10:55+01:00",
+              "modified_display": "01-12-2026"
+            },
+            {
+              "type": "file",
+              "name": "Øvelse 11- sortering.xlsx",
+              "url": "downloads/regneark/materialer/%C3%98velse%2011-%20sortering.xlsx",
+              "extension": "xlsx",
+              "size": 123433,
+              "size_display": "120,5 KB",
+              "modified": "2026-12-01T08:10:55+01:00",
+              "modified_display": "01-12-2026"
+            },
+            {
+              "type": "file",
+              "name": "Øvelse 12 - Sortering & filtrering.xlsx",
+              "url": "downloads/regneark/materialer/%C3%98velse%2012%20-%20Sortering%20%26%20filtrering.xlsx",
+              "extension": "xlsx",
+              "size": 19067,
+              "size_display": "18,6 KB",
+              "modified": "2026-12-01T08:10:55+01:00",
+              "modified_display": "01-12-2026"
+            },
+            {
+              "type": "file",
+              "name": "Øvelse 13 - Diagram.xlsx",
+              "url": "downloads/regneark/materialer/%C3%98velse%2013%20-%20Diagram.xlsx",
+              "extension": "xlsx",
+              "size": 14798,
+              "size_display": "14,5 KB",
+              "modified": "2026-12-01T08:10:55+01:00",
+              "modified_display": "01-12-2026"
+            },
+            {
+              "type": "file",
+              "name": "Øvelse 14 - Diagrammer.xlsx",
+              "url": "downloads/regneark/materialer/%C3%98velse%2014%20-%20Diagrammer.xlsx",
+              "extension": "xlsx",
+              "size": 17979,
+              "size_display": "17,6 KB",
+              "modified": "2026-12-01T08:10:55+01:00",
+              "modified_display": "01-12-2026"
+            },
+            {
+              "type": "file",
+              "name": "Øvelse 5 - Budget.xlsx",
+              "url": "downloads/regneark/materialer/%C3%98velse%205%20-%20Budget.xlsx",
+              "extension": "xlsx",
+              "size": 17742,
+              "size_display": "17,3 KB",
+              "modified": "2026-12-01T08:10:55+01:00",
+              "modified_display": "01-12-2026"
+            },
+            {
+              "type": "file",
+              "name": "Øvelse 7 - Gennemsnit.xlsx",
+              "url": "downloads/regneark/materialer/%C3%98velse%207%20-%20Gennemsnit.xlsx",
+              "extension": "xlsx",
+              "size": 19542,
+              "size_display": "19,1 KB",
+              "modified": "2026-12-01T08:10:55+01:00",
+              "modified_display": "01-12-2026"
+            },
+            {
+              "type": "file",
+              "name": "Øvelse 8- Fjerne mellemrum og opdele navne.xlsx",
+              "url": "downloads/regneark/materialer/%C3%98velse%208-%20Fjerne%20mellemrum%20og%20opdele%20navne.xlsx",
+              "extension": "xlsx",
+              "size": 17457,
+              "size_display": "17,0 KB",
+              "modified": "2026-12-01T08:10:55+01:00",
+              "modified_display": "01-12-2026"
+            },
+            {
+              "type": "file",
+              "name": "Øvelse 9 - Brug af betinget formatering.xlsx",
+              "url": "downloads/regneark/materialer/%C3%98velse%209%20-%20Brug%20af%20betinget%20formatering.xlsx",
+              "extension": "xlsx",
+              "size": 20259,
+              "size_display": "19,8 KB",
+              "modified": "2026-12-01T08:10:55+01:00",
               "modified_display": "01-12-2026"
             }
           ]
@@ -270,7 +444,7 @@
                   "extension": "docx",
                   "size": 21624,
                   "size_display": "21,1 KB",
-                  "modified": "2026-12-01T07:44:51+01:00",
+                  "modified": "2026-12-01T08:10:55+01:00",
                   "modified_display": "01-12-2026"
                 },
                 {
@@ -280,7 +454,7 @@
                   "extension": "docx",
                   "size": 18972,
                   "size_display": "18,5 KB",
-                  "modified": "2026-12-01T07:44:51+01:00",
+                  "modified": "2026-12-01T08:10:55+01:00",
                   "modified_display": "01-12-2026"
                 },
                 {
@@ -290,7 +464,7 @@
                   "extension": "docx",
                   "size": 20180,
                   "size_display": "19,7 KB",
-                  "modified": "2026-12-01T07:44:51+01:00",
+                  "modified": "2026-12-01T08:10:55+01:00",
                   "modified_display": "01-12-2026"
                 },
                 {
@@ -300,7 +474,7 @@
                   "extension": "docx",
                   "size": 20926,
                   "size_display": "20,4 KB",
-                  "modified": "2026-12-01T07:44:51+01:00",
+                  "modified": "2026-12-01T08:10:55+01:00",
                   "modified_display": "01-12-2026"
                 },
                 {
@@ -310,7 +484,7 @@
                   "extension": "docx",
                   "size": 20109,
                   "size_display": "19,6 KB",
-                  "modified": "2026-12-01T07:44:51+01:00",
+                  "modified": "2026-12-01T08:10:55+01:00",
                   "modified_display": "01-12-2026"
                 },
                 {
@@ -320,7 +494,7 @@
                   "extension": "docx",
                   "size": 20034,
                   "size_display": "19,6 KB",
-                  "modified": "2026-12-01T07:44:51+01:00",
+                  "modified": "2026-12-01T08:10:55+01:00",
                   "modified_display": "01-12-2026"
                 },
                 {
@@ -330,7 +504,7 @@
                   "extension": "docx",
                   "size": 19520,
                   "size_display": "19,1 KB",
-                  "modified": "2026-12-01T07:44:51+01:00",
+                  "modified": "2026-12-01T08:10:55+01:00",
                   "modified_display": "01-12-2026"
                 },
                 {
@@ -340,7 +514,7 @@
                   "extension": "docx",
                   "size": 20149,
                   "size_display": "19,7 KB",
-                  "modified": "2026-12-01T07:44:51+01:00",
+                  "modified": "2026-12-01T08:10:55+01:00",
                   "modified_display": "01-12-2026"
                 },
                 {
@@ -350,7 +524,7 @@
                   "extension": "docx",
                   "size": 20405,
                   "size_display": "19,9 KB",
-                  "modified": "2026-12-01T07:44:51+01:00",
+                  "modified": "2026-12-01T08:10:55+01:00",
                   "modified_display": "01-12-2026"
                 }
               ]
@@ -362,7 +536,7 @@
               "extension": "pdf",
               "size": 659553,
               "size_display": "644,1 KB",
-              "modified": "2026-12-01T07:44:51+01:00",
+              "modified": "2026-12-01T08:10:55+01:00",
               "modified_display": "01-12-2026"
             },
             {
@@ -372,7 +546,7 @@
               "extension": "pdf",
               "size": 619705,
               "size_display": "605,2 KB",
-              "modified": "2026-12-01T07:44:51+01:00",
+              "modified": "2026-12-01T08:10:55+01:00",
               "modified_display": "01-12-2026"
             },
             {
@@ -382,7 +556,7 @@
               "extension": "pdf",
               "size": 728340,
               "size_display": "711,3 KB",
-              "modified": "2026-12-01T07:44:51+01:00",
+              "modified": "2026-12-01T08:10:55+01:00",
               "modified_display": "01-12-2026"
             }
           ]
@@ -412,7 +586,7 @@
                       "extension": "pdf",
                       "size": 901974,
                       "size_display": "880,8 KB",
-                      "modified": "2026-12-01T07:44:51+01:00",
+                      "modified": "2026-12-01T08:10:55+01:00",
                       "modified_display": "01-12-2026"
                     },
                     {
@@ -422,7 +596,7 @@
                       "extension": "pdf",
                       "size": 1272836,
                       "size_display": "1,2 MB",
-                      "modified": "2026-12-01T07:44:51+01:00",
+                      "modified": "2026-12-01T08:10:55+01:00",
                       "modified_display": "01-12-2026"
                     },
                     {
@@ -432,7 +606,7 @@
                       "extension": "pdf",
                       "size": 824091,
                       "size_display": "804,8 KB",
-                      "modified": "2026-12-01T07:44:51+01:00",
+                      "modified": "2026-12-01T08:10:55+01:00",
                       "modified_display": "01-12-2026"
                     }
                   ]
@@ -448,7 +622,7 @@
                       "extension": "pdf",
                       "size": 559553,
                       "size_display": "546,4 KB",
-                      "modified": "2026-12-01T07:44:51+01:00",
+                      "modified": "2026-12-01T08:10:55+01:00",
                       "modified_display": "01-12-2026"
                     },
                     {
@@ -458,7 +632,7 @@
                       "extension": "pptx",
                       "size": 18988544,
                       "size_display": "18,1 MB",
-                      "modified": "2026-12-01T07:44:51+01:00",
+                      "modified": "2026-12-01T08:10:55+01:00",
                       "modified_display": "01-12-2026"
                     }
                   ]
@@ -474,7 +648,7 @@
                       "extension": "docx",
                       "size": 39314,
                       "size_display": "38,4 KB",
-                      "modified": "2026-12-01T07:44:51+01:00",
+                      "modified": "2026-12-01T08:10:55+01:00",
                       "modified_display": "01-12-2026"
                     },
                     {
@@ -484,7 +658,7 @@
                       "extension": "docx",
                       "size": 41690,
                       "size_display": "40,7 KB",
-                      "modified": "2026-12-01T07:44:51+01:00",
+                      "modified": "2026-12-01T08:10:55+01:00",
                       "modified_display": "01-12-2026"
                     },
                     {
@@ -494,7 +668,7 @@
                       "extension": "pdf",
                       "size": 2012118,
                       "size_display": "1,9 MB",
-                      "modified": "2026-12-01T07:44:51+01:00",
+                      "modified": "2026-12-01T08:10:55+01:00",
                       "modified_display": "01-12-2026"
                     },
                     {
@@ -504,7 +678,7 @@
                       "extension": "pdf",
                       "size": 2921760,
                       "size_display": "2,8 MB",
-                      "modified": "2026-12-01T07:44:51+01:00",
+                      "modified": "2026-12-01T08:10:55+01:00",
                       "modified_display": "01-12-2026"
                     },
                     {
@@ -514,7 +688,7 @@
                       "extension": "pdf",
                       "size": 2716425,
                       "size_display": "2,6 MB",
-                      "modified": "2026-12-01T07:44:51+01:00",
+                      "modified": "2026-12-01T08:10:55+01:00",
                       "modified_display": "01-12-2026"
                     },
                     {
@@ -524,7 +698,7 @@
                       "extension": "docx",
                       "size": 39583,
                       "size_display": "38,7 KB",
-                      "modified": "2026-12-01T07:44:51+01:00",
+                      "modified": "2026-12-01T08:10:55+01:00",
                       "modified_display": "01-12-2026"
                     },
                     {
@@ -534,7 +708,7 @@
                       "extension": "docx",
                       "size": 37534,
                       "size_display": "36,7 KB",
-                      "modified": "2026-12-01T07:44:51+01:00",
+                      "modified": "2026-12-01T08:10:55+01:00",
                       "modified_display": "01-12-2026"
                     },
                     {
@@ -544,7 +718,7 @@
                       "extension": "docx",
                       "size": 38773,
                       "size_display": "37,9 KB",
-                      "modified": "2026-12-01T07:44:51+01:00",
+                      "modified": "2026-12-01T08:10:55+01:00",
                       "modified_display": "01-12-2026"
                     }
                   ]
@@ -560,7 +734,7 @@
                       "extension": "pdf",
                       "size": 1165889,
                       "size_display": "1,1 MB",
-                      "modified": "2026-12-01T07:44:51+01:00",
+                      "modified": "2026-12-01T08:10:55+01:00",
                       "modified_display": "01-12-2026"
                     },
                     {
@@ -570,7 +744,7 @@
                       "extension": "pdf",
                       "size": 2908976,
                       "size_display": "2,8 MB",
-                      "modified": "2026-12-01T07:44:51+01:00",
+                      "modified": "2026-12-01T08:10:55+01:00",
                       "modified_display": "01-12-2026"
                     }
                   ]
@@ -586,7 +760,7 @@
                       "extension": "docx",
                       "size": 41867,
                       "size_display": "40,9 KB",
-                      "modified": "2026-12-01T07:44:51+01:00",
+                      "modified": "2026-12-01T08:10:55+01:00",
                       "modified_display": "01-12-2026"
                     },
                     {
@@ -596,7 +770,7 @@
                       "extension": "docx",
                       "size": 48001,
                       "size_display": "46,9 KB",
-                      "modified": "2026-12-01T07:44:51+01:00",
+                      "modified": "2026-12-01T08:10:55+01:00",
                       "modified_display": "01-12-2026"
                     },
                     {
@@ -606,7 +780,7 @@
                       "extension": "docx",
                       "size": 38893,
                       "size_display": "38,0 KB",
-                      "modified": "2026-12-01T07:44:51+01:00",
+                      "modified": "2026-12-01T08:10:55+01:00",
                       "modified_display": "01-12-2026"
                     },
                     {
@@ -616,7 +790,7 @@
                       "extension": "docx",
                       "size": 38813,
                       "size_display": "37,9 KB",
-                      "modified": "2026-12-01T07:44:51+01:00",
+                      "modified": "2026-12-01T08:10:55+01:00",
                       "modified_display": "01-12-2026"
                     }
                   ]
@@ -628,7 +802,7 @@
                   "extension": "pdf",
                   "size": 971704,
                   "size_display": "948,9 KB",
-                  "modified": "2026-12-01T07:44:51+01:00",
+                  "modified": "2026-12-01T08:10:55+01:00",
                   "modified_display": "01-12-2026"
                 },
                 {
@@ -638,7 +812,7 @@
                   "extension": "pdf",
                   "size": 295590,
                   "size_display": "288,7 KB",
-                  "modified": "2026-12-01T07:44:51+01:00",
+                  "modified": "2026-12-01T08:10:55+01:00",
                   "modified_display": "01-12-2026"
                 }
               ]
@@ -654,7 +828,7 @@
                   "extension": "pptx",
                   "size": 9924302,
                   "size_display": "9,5 MB",
-                  "modified": "2026-12-01T07:44:51+01:00",
+                  "modified": "2026-12-01T08:10:55+01:00",
                   "modified_display": "01-12-2026"
                 },
                 {
@@ -664,7 +838,7 @@
                   "extension": "xlsx",
                   "size": 9439,
                   "size_display": "9,2 KB",
-                  "modified": "2026-12-01T07:44:51+01:00",
+                  "modified": "2026-12-01T08:10:55+01:00",
                   "modified_display": "01-12-2026"
                 },
                 {
@@ -674,7 +848,7 @@
                   "extension": "docx",
                   "size": 52561,
                   "size_display": "51,3 KB",
-                  "modified": "2026-12-01T07:44:51+01:00",
+                  "modified": "2026-12-01T08:10:55+01:00",
                   "modified_display": "01-12-2026"
                 },
                 {
@@ -684,7 +858,7 @@
                   "extension": "pdf",
                   "size": 1313011,
                   "size_display": "1,3 MB",
-                  "modified": "2026-12-01T07:44:51+01:00",
+                  "modified": "2026-12-01T08:10:55+01:00",
                   "modified_display": "01-12-2026"
                 },
                 {
@@ -694,7 +868,7 @@
                   "extension": "pdf",
                   "size": 1728186,
                   "size_display": "1,6 MB",
-                  "modified": "2026-12-01T07:44:51+01:00",
+                  "modified": "2026-12-01T08:10:55+01:00",
                   "modified_display": "01-12-2026"
                 },
                 {
@@ -704,7 +878,7 @@
                   "extension": "pdf",
                   "size": 986181,
                   "size_display": "963,1 KB",
-                  "modified": "2026-12-01T07:44:51+01:00",
+                  "modified": "2026-12-01T08:10:55+01:00",
                   "modified_display": "01-12-2026"
                 },
                 {
@@ -714,7 +888,7 @@
                   "extension": "pdf",
                   "size": 1110368,
                   "size_display": "1,1 MB",
-                  "modified": "2026-12-01T07:44:51+01:00",
+                  "modified": "2026-12-01T08:10:55+01:00",
                   "modified_display": "01-12-2026"
                 },
                 {
@@ -724,7 +898,7 @@
                   "extension": "xlsx",
                   "size": 463815,
                   "size_display": "452,9 KB",
-                  "modified": "2026-12-01T07:44:51+01:00",
+                  "modified": "2026-12-01T08:10:55+01:00",
                   "modified_display": "01-12-2026"
                 },
                 {
@@ -734,7 +908,7 @@
                   "extension": "xlsx",
                   "size": 1161639,
                   "size_display": "1,1 MB",
-                  "modified": "2026-12-01T07:44:51+01:00",
+                  "modified": "2026-12-01T08:10:55+01:00",
                   "modified_display": "01-12-2026"
                 }
               ]
